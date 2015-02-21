@@ -27,3 +27,6 @@ Dates:
 
 	Destroyed: November 9 1989  
 
+Fonts:  
+        Cyrillic: <link href='http://fonts.googleapis.com/css?family=PT+Sans&subset=latin,cyrillic' rel='stylesheet' type='text/css'>
+
