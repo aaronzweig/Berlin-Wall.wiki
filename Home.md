@@ -8,7 +8,7 @@ Languages:
 
 		Français: Le mur de Berlin est en baisse  
 
-		Русский: Берлинская стена вниза  
+		Русский: Берлинская стена упала 
 
 	Wall is up:  
 
@@ -18,7 +18,7 @@ Languages:
 
 		Français: La mur de Berlin est en place  
 
-		Русский: Берлинская стена является вверх  
+		Русский: Берлинская стена ещё стоит 
 
 
 Dates:  
