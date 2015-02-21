@@ -18,7 +18,7 @@ Languages:
 
 		Français: La mur de Berlin est en place  
 
-		Русский: Берлинская стена ещё является
+		Русский: Берлинская стена стоит
 
 
 Dates:  
