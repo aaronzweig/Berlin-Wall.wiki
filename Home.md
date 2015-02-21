@@ -6,7 +6,7 @@ Languages:
 
 		Deutsch: Die Berliner Mauer gefallen ist  
 
-		Français: Le mur de Berlin est en baisse  
+		Français: Le mur de Berlin est tombé 
 
 		Русский: Берлинская стена упала 
 
